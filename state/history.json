@@ -1204,6 +1204,20 @@
       "publish_started_at": "2026-11-29T02:58:12+00:00",
       "updated_at": "2026-11-29T02:58:15+00:00",
       "error": null
+    },
+    {
+      "key": "2026-11-29:manana",
+      "date": "2026-11-29",
+      "slot": "manana",
+      "story_id": "18-cartas-clientas-portada",
+      "status": "published",
+      "attempts": 1,
+      "container_id": "18110466626363588",
+      "media_id": "18654841135010637",
+      "permalink": "https://www.instagram.com/stories/tu_depilacion/4041327628179772738",
+      "publish_started_at": "2026-11-29T20:23:43+00:00",
+      "updated_at": "2026-11-29T20:23:46+00:00",
+      "error": null
     }
   ]
 }
