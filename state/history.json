@@ -1218,6 +1218,20 @@
       "publish_started_at": "2026-11-29T20:23:43+00:00",
       "updated_at": "2026-11-29T20:23:46+00:00",
       "error": null
+    },
+    {
+      "key": "2026-11-29:noche",
+      "date": "2026-11-29",
+      "slot": "noche",
+      "story_id": "01-buscador-portada",
+      "status": "published",
+      "attempts": 1,
+      "container_id": "18110482661363588",
+      "media_id": "18082548254548470",
+      "permalink": "https://www.instagram.com/stories/tu_depilacion/4041502080464465264",
+      "publish_started_at": "2026-11-30T02:10:19+00:00",
+      "updated_at": "2026-11-30T02:10:21+00:00",
+      "error": null
     }
   ]
 }
