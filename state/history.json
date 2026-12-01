@@ -1246,6 +1246,20 @@
       "publish_started_at": "2026-12-01T03:02:25+00:00",
       "updated_at": "2026-12-01T03:02:28+00:00",
       "error": null
+    },
+    {
+      "key": "2026-12-01:manana",
+      "date": "2026-12-01",
+      "slot": "manana",
+      "story_id": "05-check-vacaciones-portada",
+      "status": "published",
+      "attempts": 1,
+      "container_id": "18110644343363588",
+      "media_id": "18447037678196582",
+      "permalink": "https://www.instagram.com/stories/tu_depilacion/4042790727034547863",
+      "publish_started_at": "2026-12-01T20:50:35+00:00",
+      "updated_at": "2026-12-01T20:50:40+00:00",
+      "error": null
     }
   ]
 }
