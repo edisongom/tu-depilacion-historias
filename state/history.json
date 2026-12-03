@@ -1274,6 +1274,20 @@
       "publish_started_at": "2026-12-02T16:42:59+00:00",
       "updated_at": "2026-12-02T16:43:02+00:00",
       "error": null
+    },
+    {
+      "key": "2026-12-03:manana",
+      "date": "2026-12-03",
+      "slot": "manana",
+      "story_id": "20-postit-cremas-portada",
+      "status": "published",
+      "attempts": 1,
+      "container_id": "18110801264363588",
+      "media_id": "18083140931740756",
+      "permalink": "https://www.instagram.com/stories/tu_depilacion/4044176982187804169",
+      "publish_started_at": "2026-12-03T18:44:52+00:00",
+      "updated_at": "2026-12-03T18:44:55+00:00",
+      "error": null
     }
   ]
 }
