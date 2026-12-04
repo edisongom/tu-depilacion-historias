@@ -1288,6 +1288,20 @@
       "publish_started_at": "2026-12-03T18:44:52+00:00",
       "updated_at": "2026-12-03T18:44:55+00:00",
       "error": null
+    },
+    {
+      "key": "2026-12-03:noche",
+      "date": "2026-12-03",
+      "slot": "noche",
+      "story_id": "18-resenas-rapidas-portada",
+      "status": "published",
+      "attempts": 1,
+      "container_id": "18110845514363588",
+      "media_id": "18657276409036506",
+      "permalink": "https://www.instagram.com/stories/tu_depilacion/4044635238303483528",
+      "publish_started_at": "2026-12-04T09:55:20+00:00",
+      "updated_at": "2026-12-04T09:55:24+00:00",
+      "error": null
     }
   ]
 }
