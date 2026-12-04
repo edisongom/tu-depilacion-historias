@@ -1302,6 +1302,20 @@
       "publish_started_at": "2026-12-04T09:55:20+00:00",
       "updated_at": "2026-12-04T09:55:24+00:00",
       "error": null
+    },
+    {
+      "key": "2026-12-04:manana",
+      "date": "2026-12-04",
+      "slot": "manana",
+      "story_id": "13-receta-portada",
+      "status": "published",
+      "attempts": 1,
+      "container_id": "18110857127363588",
+      "media_id": "18111080537343381",
+      "permalink": "https://www.instagram.com/stories/tu_depilacion/4044739574081442599",
+      "publish_started_at": "2026-12-04T13:22:38+00:00",
+      "updated_at": "2026-12-04T13:22:42+00:00",
+      "error": null
     }
   ]
 }
