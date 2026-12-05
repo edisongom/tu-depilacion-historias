@@ -1330,6 +1330,20 @@
       "publish_started_at": "2026-12-05T01:42:22+00:00",
       "updated_at": "2026-12-05T01:42:27+00:00",
       "error": null
+    },
+    {
+      "key": "2026-12-05:manana",
+      "date": "2026-12-05",
+      "slot": "manana",
+      "story_id": "19-mito-verdad-vello-fino-portada",
+      "status": "published",
+      "attempts": 1,
+      "container_id": "18110965406363588",
+      "media_id": "18654331252033781",
+      "permalink": "https://www.instagram.com/stories/tu_depilacion/4045631501283049130",
+      "publish_started_at": "2026-12-05T18:54:44+00:00",
+      "updated_at": "2026-12-05T18:54:46+00:00",
+      "error": null
     }
   ]
 }
