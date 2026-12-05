@@ -1316,6 +1316,20 @@
       "publish_started_at": "2026-12-04T13:22:38+00:00",
       "updated_at": "2026-12-04T13:22:42+00:00",
       "error": null
+    },
+    {
+      "key": "2026-12-04:noche",
+      "date": "2026-12-04",
+      "slot": "noche",
+      "story_id": "07-barras-dolor-portada",
+      "status": "published",
+      "attempts": 1,
+      "container_id": "18110906441363588",
+      "media_id": "17877817917639429",
+      "permalink": "https://www.instagram.com/stories/tu_depilacion/4045111920381834392",
+      "publish_started_at": "2026-12-05T01:42:22+00:00",
+      "updated_at": "2026-12-05T01:42:27+00:00",
+      "error": null
     }
   ]
 }
