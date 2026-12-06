@@ -1344,6 +1344,20 @@
       "publish_started_at": "2026-12-05T18:54:44+00:00",
       "updated_at": "2026-12-05T18:54:46+00:00",
       "error": null
+    },
+    {
+      "key": "2026-12-05:noche",
+      "date": "2026-12-05",
+      "slot": "noche",
+      "story_id": "05-suma-verano-portada",
+      "status": "published",
+      "attempts": 1,
+      "container_id": "18110982689363588",
+      "media_id": "17920095129501092",
+      "permalink": "https://www.instagram.com/stories/tu_depilacion/4045812449177608820",
+      "publish_started_at": "2026-12-06T00:54:12+00:00",
+      "updated_at": "2026-12-06T00:54:15+00:00",
+      "error": null
     }
   ]
 }
