@@ -1372,6 +1372,20 @@
       "publish_started_at": "2026-12-06T17:47:44+00:00",
       "updated_at": "2026-12-06T17:47:49+00:00",
       "error": null
+    },
+    {
+      "key": "2026-12-06:noche",
+      "date": "2026-12-06",
+      "slot": "noche",
+      "story_id": "08-barras-duracion-portada",
+      "status": "published",
+      "attempts": 1,
+      "container_id": "18111086375363588",
+      "media_id": "18173159203415080",
+      "permalink": "https://www.instagram.com/stories/tu_depilacion/4046748214933933614",
+      "publish_started_at": "2026-12-07T07:53:27+00:00",
+      "updated_at": "2026-12-07T07:53:30+00:00",
+      "error": null
     }
   ]
 }
