@@ -1386,6 +1386,20 @@
       "publish_started_at": "2026-12-07T07:53:27+00:00",
       "updated_at": "2026-12-07T07:53:30+00:00",
       "error": null
+    },
+    {
+      "key": "2026-12-07:noche",
+      "date": "2026-12-07",
+      "slot": "noche",
+      "story_id": "09-quiz-cada-cuanto-portada",
+      "status": "published",
+      "attempts": 1,
+      "container_id": "18111164765363588",
+      "media_id": "18015798518770371",
+      "permalink": "https://www.instagram.com/stories/tu_depilacion/4047463047438339429",
+      "publish_started_at": "2026-12-08T07:33:41+00:00",
+      "updated_at": "2026-12-08T07:33:44+00:00",
+      "error": null
     }
   ]
 }
