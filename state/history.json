@@ -1428,6 +1428,20 @@
       "publish_started_at": "2026-12-09T04:41:18+00:00",
       "updated_at": "2026-12-09T04:41:22+00:00",
       "error": null
+    },
+    {
+      "key": "2026-12-09:noche",
+      "date": "2026-12-09",
+      "slot": "noche",
+      "story_id": "06-check-matrimonio-portada",
+      "status": "published",
+      "attempts": 1,
+      "container_id": "18111362069363588",
+      "media_id": "18120611620816047",
+      "permalink": "https://www.instagram.com/stories/tu_depilacion/4048931900341275765",
+      "publish_started_at": "2026-12-10T08:11:59+00:00",
+      "updated_at": "2026-12-10T08:12:02+00:00",
+      "error": null
     }
   ]
 }
