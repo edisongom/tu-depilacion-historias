@@ -1442,6 +1442,34 @@
       "publish_started_at": "2026-12-10T08:11:59+00:00",
       "updated_at": "2026-12-10T08:12:02+00:00",
       "error": null
+    },
+    {
+      "key": "2026-12-10:jueves-reel",
+      "date": "2026-12-10",
+      "slot": "jueves-reel",
+      "story_id": "reel:a02-chat-primera-vez.mp4",
+      "status": "published",
+      "attempts": 1,
+      "container_id": "18111428900363588",
+      "media_id": "18141866596731421",
+      "permalink": "https://www.instagram.com/reel/DgymPRCCMy8/",
+      "publish_started_at": "2026-12-11T01:55:53+00:00",
+      "updated_at": "2026-12-11T01:56:02+00:00",
+      "error": null
+    },
+    {
+      "key": "2026-12-10:noche",
+      "date": "2026-12-10",
+      "slot": "noche",
+      "story_id": "03-chat-horario-portada",
+      "status": "published",
+      "attempts": 1,
+      "container_id": "18111428924363588",
+      "media_id": "18120770942140488",
+      "permalink": "https://www.instagram.com/stories/tu_depilacion/4049467483391703064",
+      "publish_started_at": "2026-12-11T01:56:09+00:00",
+      "updated_at": "2026-12-11T01:56:15+00:00",
+      "error": null
     }
   ]
 }
