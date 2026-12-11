@@ -1470,6 +1470,20 @@
       "publish_started_at": "2026-12-11T01:56:09+00:00",
       "updated_at": "2026-12-11T01:56:15+00:00",
       "error": null
+    },
+    {
+      "key": "2026-12-11:manana",
+      "date": "2026-12-11",
+      "slot": "manana",
+      "story_id": "11-diccionario-portada",
+      "status": "published",
+      "attempts": 1,
+      "container_id": "18111469730363588",
+      "media_id": "18082198103429180",
+      "permalink": "https://www.instagram.com/stories/tu_depilacion/4049767951771912281",
+      "publish_started_at": "2026-12-11T11:53:07+00:00",
+      "updated_at": "2026-12-11T11:53:11+00:00",
+      "error": null
     }
   ]
 }
