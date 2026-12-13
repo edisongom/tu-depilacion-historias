@@ -1498,6 +1498,20 @@
       "publish_started_at": "2026-12-12T09:22:59+00:00",
       "updated_at": "2026-12-12T09:23:03+00:00",
       "error": null
+    },
+    {
+      "key": "2026-12-13:manana",
+      "date": "2026-12-13",
+      "slot": "manana",
+      "story_id": "13-cifras-portada",
+      "status": "published",
+      "attempts": 1,
+      "container_id": "18111705998363588",
+      "media_id": "18123098323982927",
+      "permalink": "https://www.instagram.com/stories/tu_depilacion/4051310664220405238",
+      "publish_started_at": "2026-12-13T14:58:13+00:00",
+      "updated_at": "2026-12-13T14:58:17+00:00",
+      "error": null
     }
   ]
 }
