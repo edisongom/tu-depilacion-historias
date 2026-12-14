@@ -1512,6 +1512,20 @@
       "publish_started_at": "2026-12-13T14:58:13+00:00",
       "updated_at": "2026-12-13T14:58:17+00:00",
       "error": null
+    },
+    {
+      "key": "2026-12-13:noche",
+      "date": "2026-12-13",
+      "slot": "noche",
+      "story_id": "17992869695952111",
+      "status": "failed",
+      "attempts": 1,
+      "container_id": null,
+      "media_id": null,
+      "permalink": null,
+      "publish_started_at": null,
+      "updated_at": "2026-12-14T05:34:58+00:00",
+      "error": "An unknown error has occurred. [http=500, code=1, type=OAuthException, trace=A2zgUrXdMSwNgH9j7p-ikuj]"
     }
   ]
 }
