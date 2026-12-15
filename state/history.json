@@ -1526,6 +1526,20 @@
       "publish_started_at": null,
       "updated_at": "2026-12-14T05:34:58+00:00",
       "error": "An unknown error has occurred. [http=500, code=1, type=OAuthException, trace=A2zgUrXdMSwNgH9j7p-ikuj]"
+    },
+    {
+      "key": "2026-12-15:manana",
+      "date": "2026-12-15",
+      "slot": "manana",
+      "story_id": "como-reservar",
+      "status": "published",
+      "attempts": 1,
+      "container_id": "18111900887363588",
+      "media_id": "18186122968429407",
+      "permalink": "https://www.instagram.com/stories/tu_depilacion/4052821513816698213",
+      "publish_started_at": "2026-12-15T16:59:58+00:00",
+      "updated_at": "2026-12-15T17:00:01+00:00",
+      "error": null
     }
   ]
 }
