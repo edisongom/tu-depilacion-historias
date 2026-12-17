@@ -1568,6 +1568,20 @@
       "publish_started_at": "2026-12-16T18:51:48+00:00",
       "updated_at": "2026-12-16T18:51:57+00:00",
       "error": null
+    },
+    {
+      "key": "2026-12-16:noche",
+      "date": "2026-12-16",
+      "slot": "noche",
+      "story_id": "18037729973777045",
+      "status": "published",
+      "attempts": 1,
+      "container_id": "18112012379363588",
+      "media_id": "18164119741512548",
+      "permalink": "https://www.instagram.com/stories/tu_depilacion/4053784474365120559",
+      "publish_started_at": "2026-12-17T00:53:29+00:00",
+      "updated_at": "2026-12-17T00:53:36+00:00",
+      "error": null
     }
   ]
 }
