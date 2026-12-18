@@ -1624,6 +1624,20 @@
       "publish_started_at": "2026-12-18T01:52:58+00:00",
       "updated_at": "2026-12-18T01:53:05+00:00",
       "error": null
+    },
+    {
+      "key": "2026-12-18:manana",
+      "date": "2026-12-18",
+      "slot": "manana",
+      "story_id": "precios-cuerpo-2",
+      "status": "published",
+      "attempts": 1,
+      "container_id": "18112138022363588",
+      "media_id": "17947179060389988",
+      "permalink": "https://www.instagram.com/stories/tu_depilacion/4054889364215737100",
+      "publish_started_at": "2026-12-18T13:28:28+00:00",
+      "updated_at": "2026-12-18T13:28:30+00:00",
+      "error": null
     }
   ]
 }
