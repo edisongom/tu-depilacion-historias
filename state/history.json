@@ -1750,6 +1750,20 @@
       "publish_started_at": "2026-12-22T12:01:24+00:00",
       "updated_at": "2026-12-22T12:01:29+00:00",
       "error": null
+    },
+    {
+      "key": "2026-12-22:noche",
+      "date": "2026-12-22",
+      "slot": "noche",
+      "story_id": "mito-vello-grueso",
+      "status": "published",
+      "attempts": 1,
+      "container_id": "18112528043363588",
+      "media_id": "18047641298832803",
+      "permalink": "https://www.instagram.com/stories/tu_depilacion/4058137071071323960",
+      "publish_started_at": "2026-12-23T01:01:04+00:00",
+      "updated_at": "2026-12-23T01:01:08+00:00",
+      "error": null
     }
   ]
 }
