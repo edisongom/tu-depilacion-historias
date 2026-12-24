@@ -1792,6 +1792,20 @@
       "publish_started_at": "2026-12-24T00:45:57+00:00",
       "updated_at": "2026-12-24T00:45:59+00:00",
       "error": null
+    },
+    {
+      "key": "2026-12-24:manana",
+      "date": "2026-12-24",
+      "slot": "manana",
+      "story_id": "18151978672446626",
+      "status": "published",
+      "attempts": 1,
+      "container_id": "18112647380363588",
+      "media_id": "17928509514220830",
+      "permalink": "https://www.instagram.com/stories/tu_depilacion/4059209361690831090",
+      "publish_started_at": "2026-12-24T12:31:48+00:00",
+      "updated_at": "2026-12-24T12:31:54+00:00",
+      "error": null
     }
   ]
 }
