@@ -1794,6 +1794,20 @@
       "error": null
     },
     {
+      "key": "2026-12-24:jueves-reel",
+      "date": "2026-12-24",
+      "slot": "jueves-reel",
+      "story_id": "reel:a04-suma-cara-completa.mp4",
+      "status": "published",
+      "attempts": 1,
+      "container_id": "18112694750363588",
+      "media_id": "18114480986346361",
+      "permalink": "https://www.instagram.com/reel/DhWVaMigpl5/",
+      "publish_started_at": "2026-12-24T23:01:27+00:00",
+      "updated_at": "2026-12-24T23:01:35+00:00",
+      "error": null
+    },
+    {
       "key": "2026-12-24:manana",
       "date": "2026-12-24",
       "slot": "manana",
