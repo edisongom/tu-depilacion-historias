@@ -1848,6 +1848,20 @@
       "publish_started_at": "2026-12-25T13:15:51+00:00",
       "updated_at": "2026-12-25T13:15:54+00:00",
       "error": null
+    },
+    {
+      "key": "2026-12-25:noche",
+      "date": "2026-12-25",
+      "slot": "noche",
+      "story_id": "precios-cuerpo-1",
+      "status": "published",
+      "attempts": 1,
+      "container_id": "18112795256363588",
+      "media_id": "17921316564510557",
+      "permalink": "https://www.instagram.com/stories/tu_depilacion/4060304013916177589",
+      "publish_started_at": "2026-12-26T00:46:25+00:00",
+      "updated_at": "2026-12-26T00:46:28+00:00",
+      "error": null
     }
   ]
 }
