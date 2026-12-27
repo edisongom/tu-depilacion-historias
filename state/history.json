@@ -1890,6 +1890,20 @@
       "publish_started_at": "2026-12-26T23:45:58+00:00",
       "updated_at": "2026-12-26T23:46:04+00:00",
       "error": null
+    },
+    {
+      "key": "2026-12-27:manana",
+      "date": "2026-12-27",
+      "slot": "manana",
+      "story_id": "ubicacion-horario",
+      "status": "published",
+      "attempts": 1,
+      "container_id": "18112922183363588",
+      "media_id": "18623651728064849",
+      "permalink": "https://www.instagram.com/stories/tu_depilacion/4061421130841416737",
+      "publish_started_at": "2026-12-27T13:45:55+00:00",
+      "updated_at": "2026-12-27T13:45:58+00:00",
+      "error": null
     }
   ]
 }
