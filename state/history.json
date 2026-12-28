@@ -1918,6 +1918,20 @@
       "publish_started_at": "2026-12-28T00:01:07+00:00",
       "updated_at": "2026-12-28T00:01:10+00:00",
       "error": null
+    },
+    {
+      "key": "2026-12-28:manana",
+      "date": "2026-12-28",
+      "slot": "manana",
+      "story_id": "mito-afeitar-antes",
+      "status": "published",
+      "attempts": 1,
+      "container_id": "18112994528363588",
+      "media_id": "18018808247996471",
+      "permalink": "https://www.instagram.com/stories/tu_depilacion/4062077998904108147",
+      "publish_started_at": "2026-12-28T11:31:00+00:00",
+      "updated_at": "2026-12-28T11:31:03+00:00",
+      "error": null
     }
   ]
 }
