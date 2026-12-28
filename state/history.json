@@ -1904,6 +1904,20 @@
       "publish_started_at": "2026-12-27T13:45:55+00:00",
       "updated_at": "2026-12-27T13:45:58+00:00",
       "error": null
+    },
+    {
+      "key": "2026-12-27:noche",
+      "date": "2026-12-27",
+      "slot": "noche",
+      "story_id": "precios-rostro-brazos",
+      "status": "published",
+      "attempts": 1,
+      "container_id": "18112957829363588",
+      "media_id": "18237509935335855",
+      "permalink": "https://www.instagram.com/stories/tu_depilacion/4061730771458194429",
+      "publish_started_at": "2026-12-28T00:01:07+00:00",
+      "updated_at": "2026-12-28T00:01:10+00:00",
+      "error": null
     }
   ]
 }
