@@ -1932,6 +1932,20 @@
       "publish_started_at": "2026-12-28T11:31:00+00:00",
       "updated_at": "2026-12-28T11:31:03+00:00",
       "error": null
+    },
+    {
+      "key": "2026-12-28:noche",
+      "date": "2026-12-28",
+      "slot": "noche",
+      "story_id": "08-quiz-5mm-portada",
+      "status": "published",
+      "attempts": 1,
+      "container_id": "18113039090363588",
+      "media_id": "18198602182357803",
+      "permalink": "https://www.instagram.com/stories/tu_depilacion/4062432767095388130",
+      "publish_started_at": "2026-12-28T23:15:51+00:00",
+      "updated_at": "2026-12-28T23:15:54+00:00",
+      "error": null
     }
   ]
 }
