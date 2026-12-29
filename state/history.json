@@ -1946,6 +1946,20 @@
       "publish_started_at": "2026-12-28T23:15:51+00:00",
       "updated_at": "2026-12-28T23:15:54+00:00",
       "error": null
+    },
+    {
+      "key": "2026-12-29:manana",
+      "date": "2026-12-29",
+      "slot": "manana",
+      "story_id": "11-quiz-donde-portada",
+      "status": "published",
+      "attempts": 1,
+      "container_id": "18113074442363588",
+      "media_id": "18292987039288957",
+      "permalink": "https://www.instagram.com/stories/tu_depilacion/4062802721904089636",
+      "publish_started_at": "2026-12-29T11:30:53+00:00",
+      "updated_at": "2026-12-29T11:30:57+00:00",
+      "error": null
     }
   ]
 }
