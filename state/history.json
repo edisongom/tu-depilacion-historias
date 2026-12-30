@@ -1974,6 +1974,20 @@
       "publish_started_at": "2026-12-30T02:01:25+00:00",
       "updated_at": "2026-12-30T02:01:28+00:00",
       "error": null
+    },
+    {
+      "key": "2026-12-30:manana",
+      "date": "2026-12-30",
+      "slot": "manana",
+      "story_id": "10-quiz-afeitarse-portada",
+      "status": "published",
+      "attempts": 1,
+      "container_id": "18113152121363588",
+      "media_id": "17981033039940237",
+      "permalink": "https://www.instagram.com/stories/tu_depilacion/4063519938945557586",
+      "publish_started_at": "2026-12-30T11:15:54+00:00",
+      "updated_at": "2026-12-30T11:15:57+00:00",
+      "error": null
     }
   ]
 }
