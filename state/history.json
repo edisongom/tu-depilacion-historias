@@ -1960,6 +1960,20 @@
       "publish_started_at": "2026-12-29T11:30:53+00:00",
       "updated_at": "2026-12-29T11:30:57+00:00",
       "error": null
+    },
+    {
+      "key": "2026-12-29:noche",
+      "date": "2026-12-29",
+      "slot": "noche",
+      "story_id": "17-cartas-zona-portada",
+      "status": "published",
+      "attempts": 1,
+      "container_id": "18113123582363588",
+      "media_id": "18117419678570028",
+      "permalink": "https://www.instagram.com/stories/tu_depilacion/4063240866609423818",
+      "publish_started_at": "2026-12-30T02:01:25+00:00",
+      "updated_at": "2026-12-30T02:01:28+00:00",
+      "error": null
     }
   ]
 }
