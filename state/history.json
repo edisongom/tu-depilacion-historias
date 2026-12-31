@@ -2002,6 +2002,20 @@
       "publish_started_at": "2026-12-30T23:31:27+00:00",
       "updated_at": "2026-12-30T23:31:30+00:00",
       "error": null
+    },
+    {
+      "key": "2026-12-31:manana",
+      "date": "2026-12-31",
+      "slot": "manana",
+      "story_id": "02-chat-primera-vez-portada",
+      "status": "published",
+      "attempts": 1,
+      "container_id": "18113239898363588",
+      "media_id": "18581041591077137",
+      "permalink": "https://www.instagram.com/stories/tu_depilacion/4064245079464436016",
+      "publish_started_at": "2026-12-31T11:16:35+00:00",
+      "updated_at": "2026-12-31T11:16:37+00:00",
+      "error": null
     }
   ]
 }
