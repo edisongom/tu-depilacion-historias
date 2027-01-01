@@ -2058,6 +2058,20 @@
       "publish_started_at": "2027-01-01T12:00:59+00:00",
       "updated_at": "2027-01-01T12:01:03+00:00",
       "error": null
+    },
+    {
+      "key": "2027-01-01:noche",
+      "date": "2027-01-01",
+      "slot": "noche",
+      "story_id": "15-boleta-express-portada",
+      "status": "published",
+      "attempts": 1,
+      "container_id": "18113411903363588",
+      "media_id": "17899882632436031",
+      "permalink": "https://www.instagram.com/stories/tu_depilacion/4065347015215440362",
+      "publish_started_at": "2027-01-01T23:45:56+00:00",
+      "updated_at": "2027-01-01T23:46:00+00:00",
+      "error": null
     }
   ]
 }
