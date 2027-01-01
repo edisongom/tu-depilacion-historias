@@ -2030,6 +2030,20 @@
       "publish_started_at": "2026-12-31T11:16:35+00:00",
       "updated_at": "2026-12-31T11:16:37+00:00",
       "error": null
+    },
+    {
+      "key": "2026-12-31:noche",
+      "date": "2026-12-31",
+      "slot": "noche",
+      "story_id": "17-con-10-mil-portada",
+      "status": "published",
+      "attempts": 1,
+      "container_id": "18113308325363588",
+      "media_id": "17893752375690521",
+      "permalink": "https://www.instagram.com/stories/tu_depilacion/4064630047365634185",
+      "publish_started_at": "2027-01-01T00:01:27+00:00",
+      "updated_at": "2027-01-01T00:01:30+00:00",
+      "error": null
     }
   ]
 }
