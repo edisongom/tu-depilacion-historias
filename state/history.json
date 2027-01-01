@@ -2044,6 +2044,20 @@
       "publish_started_at": "2027-01-01T00:01:27+00:00",
       "updated_at": "2027-01-01T00:01:30+00:00",
       "error": null
+    },
+    {
+      "key": "2027-01-01:manana",
+      "date": "2027-01-01",
+      "slot": "manana",
+      "story_id": "14-pov-primera-vez-portada",
+      "status": "published",
+      "attempts": 1,
+      "container_id": "18113368301363588",
+      "media_id": "18142549637492560",
+      "permalink": "https://www.instagram.com/stories/tu_depilacion/4064992201005150759",
+      "publish_started_at": "2027-01-01T12:00:59+00:00",
+      "updated_at": "2027-01-01T12:01:03+00:00",
+      "error": null
     }
   ]
 }
