@@ -2072,6 +2072,20 @@
       "publish_started_at": "2027-01-01T23:45:56+00:00",
       "updated_at": "2027-01-01T23:46:00+00:00",
       "error": null
+    },
+    {
+      "key": "2027-01-02:manana",
+      "date": "2027-01-02",
+      "slot": "manana",
+      "story_id": "01-chat-reservar-portada",
+      "status": "published",
+      "attempts": 1,
+      "container_id": "18113452334363588",
+      "media_id": "18132665257863673",
+      "permalink": "https://www.instagram.com/stories/tu_depilacion/4065709371564614969",
+      "publish_started_at": "2027-01-02T11:45:54+00:00",
+      "updated_at": "2027-01-02T11:45:57+00:00",
+      "error": null
     }
   ]
 }
